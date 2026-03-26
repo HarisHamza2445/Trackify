@@ -1,0 +1,13 @@
+{
+  "name": "trackify",
+  "version": "1.0.0",
+  "description": "Minimalist Expense Tracker deployed as a unified Node server",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "cd backend && node server.js",
+    "build": "cd frontend && npm install && npm run build && cd ../backend && npm install"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
