@@ -50,7 +50,7 @@ const ExpenseForm = () => {
             )}
             
             <form onSubmit={handleSubmit}>
-                <div style={{ display: 'flex', gap: '1rem' }} className="input-group">
+                <div className="input-row">
                     <div style={{ flex: 1 }}>
                         <select 
                             name="type" 
@@ -89,7 +89,7 @@ const ExpenseForm = () => {
                     />
                 </div>
 
-                <div style={{ display: 'flex', gap: '1rem' }} className="input-group">
+                <div className="input-row">
                     <div style={{ flex: 1 }}>
                         <select 
                             name="category" 

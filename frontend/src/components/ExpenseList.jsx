@@ -15,7 +15,7 @@ const ExpenseList = () => {
     };
 
     return (
-        <div className="modern-card" style={{ padding: '2rem 1.5rem', height: '100%' }}>
+        <div className="modern-card" style={{ height: '100%' }}>
             <h3 className="label-text" style={{ paddingLeft: '0.5rem', marginBottom: '1.5rem', color: 'var(--text-primary)' }}>Recent Ledger</h3>
             
             {expenses.length === 0 ? (
