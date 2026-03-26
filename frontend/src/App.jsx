@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import Dashboard from './components/Dashboard';
 import ExpenseForm from './components/ExpenseForm';
 import ExpenseList from './components/ExpenseList';
-import { Home, Activity, User, Briefcase } from 'lucide-react';
+import { LayoutGrid, List, User, Activity } from 'lucide-react';
 import './index.css';
 
 function App() {
@@ -10,69 +10,60 @@ function App() {
 
   return (
     <div>
-      {/* Vercel-Style Top Navbar */}
+      {/* Premium Navbar */}
       <nav className="navbar">
         <div className="navbar-container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '2.5rem' }}>
-            {/* Brand */}
+          <div style={{ display: 'flex', alignItems: 'center', gap: '3rem' }}>
+            {/* Brand Logo */}
             <a href="#" className="nav-brand" onClick={(e) => { e.preventDefault(); setActiveTab('dashboard'); }}>
-              <div style={{ width: '24px', height: '24px', background: 'var(--text-primary)', borderRadius: '4px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                <Briefcase size={14} color="white" />
+              <div className="brand-icon">
+                <Activity size={16} color="white" strokeWidth={2.5} />
               </div>
               Trackify
             </a>
             
-            {/* Nav Links */}
+            {/* Nav Pill Links */}
             <div className="nav-links">
               <a 
                 className={`nav-item ${activeTab === 'dashboard' ? 'active' : ''}`} 
                 onClick={(e) => { e.preventDefault(); setActiveTab('dashboard'); }}
               >
-                <Home size={16} /> Dashboard
+                <LayoutGrid size={18} /> Dashboard
               </a>
               <a 
                 className={`nav-item ${activeTab === 'activity' ? 'active' : ''}`} 
                 onClick={(e) => { e.preventDefault(); setActiveTab('activity'); }}
               >
-                <Activity size={16} /> Activity
+                <List size={18} /> Transactions
               </a>
             </div>
           </div>
 
-          {/* User Profile / Settings */}
-          <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-             {/* Feedback button removed as requested */}
-             <div className="nav-user" style={{ cursor: 'pointer' }}>
-               <User size={16} color="var(--text-secondary)" />
-             </div>
+          <div className="nav-user">
+             <User size={18} color="var(--text-secondary)" />
           </div>
         </div>
       </nav>
 
-      {/* Main Page Content */}
       <div className="page-wrapper animate-in">
         <header className="page-header">
-          <h2>{activeTab === 'dashboard' ? 'Overview' : 'Recent Activity'}</h2>
+          <h2>{activeTab === 'dashboard' ? 'Financial Overview' : 'Transaction History'}</h2>
           <p className="subtitle">
-            {activeTab === 'dashboard' ? 'Your finances, beautifully tracked.' : 'Detailed transaction ledger.'}
+            {activeTab === 'dashboard' ? 'Monitor your wealth and track your daily spending.' : 'A detailed ledger of all imported activities.'}
           </p>
         </header>
 
-        <main style={{ display: 'flex', flexDirection: 'column', gap: '3rem' }}>
+        <main style={{ display: 'flex', flexDirection: 'column', gap: '2.5rem' }}>
           {activeTab === 'dashboard' ? (
               <>
                 <Dashboard />
                 <div className="dashboard-layout animate-in delay-2">
-                  <div>
-                    <ExpenseForm />
-                  </div>
-                  <div>
-                    <ExpenseList />
-                  </div>
+                  <ExpenseForm />
+                  <ExpenseList />
                 </div>
               </>
           ) : (
-              <div className="animate-in delay-1" style={{ maxWidth: '800px', margin: '0 auto', width: '100%' }}>
+              <div className="animate-in delay-1" style={{ maxWidth: '900px', margin: '0 auto', width: '100%' }}>
                   <ExpenseList />
               </div>
           )}

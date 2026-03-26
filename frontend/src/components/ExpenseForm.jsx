@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useExpenses } from '../context/ExpenseContext';
-import { CheckCircle2 } from 'lucide-react';
+import { CheckCircle2, Plus } from 'lucide-react';
 
 const ExpenseForm = () => {
     const { addExpense } = useExpenses();
@@ -39,13 +39,13 @@ const ExpenseForm = () => {
     };
 
     return (
-        <div className="modern-card animate-in delay-3" style={{ position: 'sticky', top: '2rem' }}>
-            <h3 className="label-text" style={{ marginBottom: '1.5rem', color: 'var(--text-primary)' }}>New Entry</h3>
+        <div className="modern-card animate-in delay-3" style={{ position: 'sticky', top: '5.5rem' }}>
+            <h3 className="label-text" style={{ paddingLeft: '0.2rem', marginBottom: '1.5rem', color: 'var(--text-primary)' }}>New Record</h3>
             
             {success && (
                 <div className="success-msg">
-                    <CheckCircle2 size={16} />
-                    Entry saved successfully.
+                    <CheckCircle2 size={16} strokeWidth={2.5} />
+                    Transaction saved successfully.
                 </div>
             )}
             
@@ -57,10 +57,9 @@ const ExpenseForm = () => {
                             className="minimal-input" 
                             value={formData.type} 
                             onChange={handleChange}
-                            style={{ cursor: 'pointer', appearance: 'none' }}
                         >
-                            <option value="expense">Expense</option>
-                            <option value="income">Income</option>
+                            <option value="expense">Expense (-)</option>
+                            <option value="income">Income (+)</option>
                         </select>
                     </div>
 
@@ -97,7 +96,6 @@ const ExpenseForm = () => {
                             className="minimal-input" 
                             value={formData.category} 
                             onChange={handleChange}
-                            style={{ cursor: 'pointer', appearance: 'none' }}
                         >
                             {categories.map(c => <option key={c} value={c}>{c}</option>)}
                         </select>
@@ -119,8 +117,13 @@ const ExpenseForm = () => {
                     type="submit" 
                     className="btn-modern"
                     disabled={loading}
+                    style={{ marginTop: '0.75rem' }}
                 >
-                    {loading ? 'Wait...' : 'Add'}
+                    {loading ? 'Processing...' : (
+                        <>
+                            <Plus size={18} strokeWidth={2.5} /> Add Record
+                        </>
+                    )}
                 </button>
             </form>
         </div>

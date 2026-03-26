@@ -1,6 +1,6 @@
 import React from 'react';
 import { useExpenses } from '../context/ExpenseContext';
-import { X, Inbox } from 'lucide-react';
+import { Trash2, BoxSelect } from 'lucide-react';
 
 const ExpenseList = () => {
     const { expenses, deleteExpense, loading } = useExpenses();
@@ -15,40 +15,41 @@ const ExpenseList = () => {
     };
 
     return (
-        <div className="modern-card">
-            <h3 className="label-text" style={{ marginBottom: '1.5rem', color: 'var(--text-primary)' }}>Ledger</h3>
+        <div className="modern-card" style={{ padding: '2rem 1.5rem', height: '100%' }}>
+            <h3 className="label-text" style={{ paddingLeft: '0.5rem', marginBottom: '1.5rem', color: 'var(--text-primary)' }}>Recent Ledger</h3>
             
             {expenses.length === 0 ? (
                 <div style={{ 
-                    padding: '3rem 2rem', 
+                    padding: '4rem 2rem', 
                     display: 'flex', 
                     flexDirection: 'column', 
                     alignItems: 'center', 
                     justifyContent: 'center',
-                    border: '1px dashed var(--border-light)',
+                    border: '2px dashed var(--border-light)',
                     borderRadius: 'var(--radius-lg)',
+                    background: 'var(--bg-input)',
                     marginTop: '0.5rem'
                 }}>
-                    <div style={{ background: 'var(--bg-secondary)', padding: '1rem', borderRadius: '50%', marginBottom: '1rem' }}>
-                        <Inbox size={28} color="var(--text-tertiary)" strokeWidth={1.5} />
+                    <div style={{ background: '#fff', padding: '1rem', borderRadius: '12px', marginBottom: '1rem', boxShadow: 'var(--shadow-sm)' }}>
+                        <BoxSelect size={32} color="var(--brand-primary)" strokeWidth={1.5} />
                     </div>
-                    <p style={{ color: 'var(--text-secondary)', fontSize: '1rem', fontWeight: 500, marginBottom: '0.25rem' }}>It's quiet here.</p>
-                    <p style={{ color: 'var(--text-tertiary)', fontSize: '0.85rem', textAlign: 'center' }}>Transactions will appear once added successfully.</p>
+                    <p style={{ color: 'var(--text-primary)', fontSize: '1.1rem', fontWeight: 600, marginBottom: '0.25rem' }}>No records found</p>
+                    <p style={{ color: 'var(--text-tertiary)', fontSize: '0.9rem', textAlign: 'center' }}>Transactions will automatically populate here.</p>
                 </div>
             ) : (
-                <div style={{ display: 'flex', flexDirection: 'column', maxHeight: '500px', overflowY: 'auto', paddingRight: '0.5rem' }}>
+                <div className="ledger-container">
                     {expenses.map((expense) => (
                         <div key={expense.id} className="list-item">
                             <div>
                                 <h4 className="item-title">{expense.title}</h4>
                                 <div className="item-meta">
-                                    <span>{expense.category}</span>
+                                    <span className="badge">{expense.category}</span>
                                     <span>·</span>
                                     <span>{expense.date}</span>
                                 </div>
                             </div>
 
-                            <div style={{ display: 'flex', alignItems: 'center', gap: '1.25rem' }}>
+                            <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem' }}>
                                 <span className="item-amount" style={{ 
                                     color: expense.type === 'income' ? 'var(--accent-green)' : 'var(--text-primary)'
                                 }}>
@@ -59,8 +60,9 @@ const ExpenseList = () => {
                                     onClick={() => deleteExpense(expense.id)}
                                     className="btn-ghost"
                                     aria-label="Remove"
+                                    title="Delete Record"
                                 >
-                                    <X size={18} />
+                                    <Trash2 size={18} />
                                 </button>
                             </div>
                         </div>
