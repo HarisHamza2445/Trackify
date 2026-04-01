@@ -1,1 +1,1289 @@
-[]
+[
+  {
+    "id": "1775066436660-0",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 8281,
+    "category": "Salary",
+    "type": "income",
+    "date": "2024-12-31"
+  },
+  {
+    "id": "1775066436660-1",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2025-01-01"
+  },
+  {
+    "id": "1775066436660-2",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 354,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2025-01-14"
+  },
+  {
+    "id": "1775066436660-3",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 102,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2025-01-06"
+  },
+  {
+    "id": "1775066436660-4",
+    "userId": "1775065082410",
+    "title": "Shopping generic",
+    "amount": 81,
+    "category": "Shopping",
+    "type": "expense",
+    "date": "2025-01-25"
+  },
+  {
+    "id": "1775066436660-5",
+    "userId": "1775065082410",
+    "title": "Shopping generic",
+    "amount": 124,
+    "category": "Shopping",
+    "type": "expense",
+    "date": "2025-01-11"
+  },
+  {
+    "id": "1775066436660-6",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 7240,
+    "category": "Salary",
+    "type": "income",
+    "date": "2025-01-31"
+  },
+  {
+    "id": "1775066436660-7",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2025-02-01"
+  },
+  {
+    "id": "1775066436660-8",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 167,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2025-02-12"
+  },
+  {
+    "id": "1775066436660-9",
+    "userId": "1775065082410",
+    "title": "Savings generic",
+    "amount": 339,
+    "category": "Savings",
+    "type": "expense",
+    "date": "2025-02-20"
+  },
+  {
+    "id": "1775066436660-10",
+    "userId": "1775065082410",
+    "title": "Shopping generic",
+    "amount": 71,
+    "category": "Shopping",
+    "type": "expense",
+    "date": "2025-02-23"
+  },
+  {
+    "id": "1775066436660-11",
+    "userId": "1775065082410",
+    "title": "Food generic",
+    "amount": 162,
+    "category": "Food",
+    "type": "expense",
+    "date": "2025-02-09"
+  },
+  {
+    "id": "1775066436660-12",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 7113,
+    "category": "Salary",
+    "type": "income",
+    "date": "2025-02-28"
+  },
+  {
+    "id": "1775066436660-13",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2025-03-01"
+  },
+  {
+    "id": "1775066436660-14",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 128,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2025-03-19"
+  },
+  {
+    "id": "1775066436660-15",
+    "userId": "1775065082410",
+    "title": "Savings generic",
+    "amount": 327,
+    "category": "Savings",
+    "type": "expense",
+    "date": "2025-03-21"
+  },
+  {
+    "id": "1775066436660-16",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 197,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2025-03-16"
+  },
+  {
+    "id": "1775066436660-17",
+    "userId": "1775065082410",
+    "title": "Food generic",
+    "amount": 104,
+    "category": "Food",
+    "type": "expense",
+    "date": "2025-03-15"
+  },
+  {
+    "id": "1775066436660-18",
+    "userId": "1775065082410",
+    "title": "Travel generic",
+    "amount": 386,
+    "category": "Travel",
+    "type": "expense",
+    "date": "2025-03-11"
+  },
+  {
+    "id": "1775066436660-19",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 7596,
+    "category": "Salary",
+    "type": "income",
+    "date": "2025-03-31"
+  },
+  {
+    "id": "1775066436660-20",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2025-04-01"
+  },
+  {
+    "id": "1775066436660-21",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 130,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2025-04-26"
+  },
+  {
+    "id": "1775066436660-22",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 225,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2025-04-26"
+  },
+  {
+    "id": "1775066436660-23",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 214,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2025-04-08"
+  },
+  {
+    "id": "1775066436660-24",
+    "userId": "1775065082410",
+    "title": "Travel generic",
+    "amount": 350,
+    "category": "Travel",
+    "type": "expense",
+    "date": "2025-04-07"
+  },
+  {
+    "id": "1775066436660-25",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 7617,
+    "category": "Salary",
+    "type": "income",
+    "date": "2025-04-30"
+  },
+  {
+    "id": "1775066436660-26",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2025-05-01"
+  },
+  {
+    "id": "1775066436660-27",
+    "userId": "1775065082410",
+    "title": "Food generic",
+    "amount": 189,
+    "category": "Food",
+    "type": "expense",
+    "date": "2025-05-13"
+  },
+  {
+    "id": "1775066436660-28",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 311,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2025-05-16"
+  },
+  {
+    "id": "1775066436660-29",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 260,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2025-05-10"
+  },
+  {
+    "id": "1775066436660-30",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 8290,
+    "category": "Salary",
+    "type": "income",
+    "date": "2025-05-31"
+  },
+  {
+    "id": "1775066436660-31",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2025-06-01"
+  },
+  {
+    "id": "1775066436660-32",
+    "userId": "1775065082410",
+    "title": "Home generic",
+    "amount": 264,
+    "category": "Home",
+    "type": "expense",
+    "date": "2025-06-09"
+  },
+  {
+    "id": "1775066436660-33",
+    "userId": "1775065082410",
+    "title": "Shopping generic",
+    "amount": 38,
+    "category": "Shopping",
+    "type": "expense",
+    "date": "2025-06-26"
+  },
+  {
+    "id": "1775066436660-34",
+    "userId": "1775065082410",
+    "title": "Savings generic",
+    "amount": 28,
+    "category": "Savings",
+    "type": "expense",
+    "date": "2025-06-10"
+  },
+  {
+    "id": "1775066436660-35",
+    "userId": "1775065082410",
+    "title": "Travel generic",
+    "amount": 331,
+    "category": "Travel",
+    "type": "expense",
+    "date": "2025-06-02"
+  },
+  {
+    "id": "1775066436660-36",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 7699,
+    "category": "Salary",
+    "type": "income",
+    "date": "2025-06-30"
+  },
+  {
+    "id": "1775066436660-37",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2025-07-01"
+  },
+  {
+    "id": "1775066436660-38",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 153,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2025-07-08"
+  },
+  {
+    "id": "1775066436660-39",
+    "userId": "1775065082410",
+    "title": "Shopping generic",
+    "amount": 340,
+    "category": "Shopping",
+    "type": "expense",
+    "date": "2025-07-04"
+  },
+  {
+    "id": "1775066436660-40",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 191,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2025-07-15"
+  },
+  {
+    "id": "1775066436660-41",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 7579,
+    "category": "Salary",
+    "type": "income",
+    "date": "2025-07-31"
+  },
+  {
+    "id": "1775066436660-42",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2025-08-01"
+  },
+  {
+    "id": "1775066436660-43",
+    "userId": "1775065082410",
+    "title": "Savings generic",
+    "amount": 262,
+    "category": "Savings",
+    "type": "expense",
+    "date": "2025-08-27"
+  },
+  {
+    "id": "1775066436660-44",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 98,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2025-08-20"
+  },
+  {
+    "id": "1775066436660-45",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 206,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2025-08-07"
+  },
+  {
+    "id": "1775066436660-46",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 235,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2025-08-04"
+  },
+  {
+    "id": "1775066436660-47",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 6070,
+    "category": "Salary",
+    "type": "income",
+    "date": "2025-08-31"
+  },
+  {
+    "id": "1775066436660-48",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2025-09-01"
+  },
+  {
+    "id": "1775066436660-49",
+    "userId": "1775065082410",
+    "title": "Shopping generic",
+    "amount": 155,
+    "category": "Shopping",
+    "type": "expense",
+    "date": "2025-09-16"
+  },
+  {
+    "id": "1775066436660-50",
+    "userId": "1775065082410",
+    "title": "Shopping generic",
+    "amount": 46,
+    "category": "Shopping",
+    "type": "expense",
+    "date": "2025-09-23"
+  },
+  {
+    "id": "1775066436660-51",
+    "userId": "1775065082410",
+    "title": "Travel generic",
+    "amount": 27,
+    "category": "Travel",
+    "type": "expense",
+    "date": "2025-09-04"
+  },
+  {
+    "id": "1775066436660-52",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 6519,
+    "category": "Salary",
+    "type": "income",
+    "date": "2025-09-30"
+  },
+  {
+    "id": "1775066436660-53",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2025-10-01"
+  },
+  {
+    "id": "1775066436660-54",
+    "userId": "1775065082410",
+    "title": "Shopping generic",
+    "amount": 67,
+    "category": "Shopping",
+    "type": "expense",
+    "date": "2025-10-24"
+  },
+  {
+    "id": "1775066436660-55",
+    "userId": "1775065082410",
+    "title": "Home generic",
+    "amount": 344,
+    "category": "Home",
+    "type": "expense",
+    "date": "2025-10-16"
+  },
+  {
+    "id": "1775066436660-56",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 31,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2025-10-01"
+  },
+  {
+    "id": "1775066436660-57",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 7793,
+    "category": "Salary",
+    "type": "income",
+    "date": "2025-10-31"
+  },
+  {
+    "id": "1775066436660-58",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2025-11-01"
+  },
+  {
+    "id": "1775066436660-59",
+    "userId": "1775065082410",
+    "title": "Travel generic",
+    "amount": 356,
+    "category": "Travel",
+    "type": "expense",
+    "date": "2025-11-08"
+  },
+  {
+    "id": "1775066436660-60",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 272,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2025-11-06"
+  },
+  {
+    "id": "1775066436660-61",
+    "userId": "1775065082410",
+    "title": "Home generic",
+    "amount": 339,
+    "category": "Home",
+    "type": "expense",
+    "date": "2025-11-03"
+  },
+  {
+    "id": "1775066436660-62",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 53,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2025-11-13"
+  },
+  {
+    "id": "1775066436660-63",
+    "userId": "1775065082410",
+    "title": "Travel generic",
+    "amount": 143,
+    "category": "Travel",
+    "type": "expense",
+    "date": "2025-11-07"
+  },
+  {
+    "id": "1775066436660-64",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 8007,
+    "category": "Salary",
+    "type": "income",
+    "date": "2025-11-30"
+  },
+  {
+    "id": "1775066436660-65",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2025-12-01"
+  },
+  {
+    "id": "1775066436660-66",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 42,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2025-12-18"
+  },
+  {
+    "id": "1775066436660-67",
+    "userId": "1775065082410",
+    "title": "Travel generic",
+    "amount": 119,
+    "category": "Travel",
+    "type": "expense",
+    "date": "2025-12-20"
+  },
+  {
+    "id": "1775066436660-68",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 285,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2025-12-11"
+  },
+  {
+    "id": "1775066436660-69",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 7440,
+    "category": "Salary",
+    "type": "income",
+    "date": "2025-12-31"
+  },
+  {
+    "id": "1775066436660-70",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-01-01"
+  },
+  {
+    "id": "1775066436660-71",
+    "userId": "1775065082410",
+    "title": "Shopping generic",
+    "amount": 169,
+    "category": "Shopping",
+    "type": "expense",
+    "date": "2026-01-08"
+  },
+  {
+    "id": "1775066436660-72",
+    "userId": "1775065082410",
+    "title": "Savings generic",
+    "amount": 220,
+    "category": "Savings",
+    "type": "expense",
+    "date": "2026-01-01"
+  },
+  {
+    "id": "1775066436660-73",
+    "userId": "1775065082410",
+    "title": "Savings generic",
+    "amount": 174,
+    "category": "Savings",
+    "type": "expense",
+    "date": "2026-01-11"
+  },
+  {
+    "id": "1775066436660-74",
+    "userId": "1775065082410",
+    "title": "Food generic",
+    "amount": 213,
+    "category": "Food",
+    "type": "expense",
+    "date": "2026-01-15"
+  },
+  {
+    "id": "1775066436660-75",
+    "userId": "1775065082410",
+    "title": "Shopping generic",
+    "amount": 52,
+    "category": "Shopping",
+    "type": "expense",
+    "date": "2026-01-25"
+  },
+  {
+    "id": "1775066436660-76",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 7307,
+    "category": "Salary",
+    "type": "income",
+    "date": "2026-01-31"
+  },
+  {
+    "id": "1775066436660-77",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-02-01"
+  },
+  {
+    "id": "1775066436660-78",
+    "userId": "1775065082410",
+    "title": "Travel generic",
+    "amount": 22,
+    "category": "Travel",
+    "type": "expense",
+    "date": "2026-02-02"
+  },
+  {
+    "id": "1775066436660-79",
+    "userId": "1775065082410",
+    "title": "Savings generic",
+    "amount": 308,
+    "category": "Savings",
+    "type": "expense",
+    "date": "2026-02-27"
+  },
+  {
+    "id": "1775066436660-80",
+    "userId": "1775065082410",
+    "title": "Shopping generic",
+    "amount": 205,
+    "category": "Shopping",
+    "type": "expense",
+    "date": "2026-02-05"
+  },
+  {
+    "id": "1775066436660-81",
+    "userId": "1775065082410",
+    "title": "Food generic",
+    "amount": 109,
+    "category": "Food",
+    "type": "expense",
+    "date": "2026-02-15"
+  },
+  {
+    "id": "1775066436660-82",
+    "userId": "1775065082410",
+    "title": "Home generic",
+    "amount": 256,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-02-08"
+  },
+  {
+    "id": "1775066436660-83",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 8315,
+    "category": "Salary",
+    "type": "income",
+    "date": "2026-02-28"
+  },
+  {
+    "id": "1775066436660-84",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-03-01"
+  },
+  {
+    "id": "1775066436660-85",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 65,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2026-03-08"
+  },
+  {
+    "id": "1775066436660-86",
+    "userId": "1775065082410",
+    "title": "Home generic",
+    "amount": 70,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-03-21"
+  },
+  {
+    "id": "1775066436660-87",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 105,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2026-02-28"
+  },
+  {
+    "id": "1775066436660-88",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 6137,
+    "category": "Salary",
+    "type": "income",
+    "date": "2026-03-31"
+  },
+  {
+    "id": "1775066436660-89",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-04-01"
+  },
+  {
+    "id": "1775066436660-90",
+    "userId": "1775065082410",
+    "title": "Travel generic",
+    "amount": 256,
+    "category": "Travel",
+    "type": "expense",
+    "date": "2026-04-06"
+  },
+  {
+    "id": "1775066436660-91",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 344,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2026-04-07"
+  },
+  {
+    "id": "1775066436660-92",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 96,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2026-04-14"
+  },
+  {
+    "id": "1775066436660-93",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 8308,
+    "category": "Salary",
+    "type": "income",
+    "date": "2026-04-30"
+  },
+  {
+    "id": "1775066436660-94",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-05-01"
+  },
+  {
+    "id": "1775066436660-95",
+    "userId": "1775065082410",
+    "title": "Food generic",
+    "amount": 66,
+    "category": "Food",
+    "type": "expense",
+    "date": "2026-05-10"
+  },
+  {
+    "id": "1775066436660-96",
+    "userId": "1775065082410",
+    "title": "Savings generic",
+    "amount": 21,
+    "category": "Savings",
+    "type": "expense",
+    "date": "2026-05-09"
+  },
+  {
+    "id": "1775066436660-97",
+    "userId": "1775065082410",
+    "title": "Travel generic",
+    "amount": 96,
+    "category": "Travel",
+    "type": "expense",
+    "date": "2026-05-20"
+  },
+  {
+    "id": "1775066436660-98",
+    "userId": "1775065082410",
+    "title": "Food generic",
+    "amount": 111,
+    "category": "Food",
+    "type": "expense",
+    "date": "2026-05-08"
+  },
+  {
+    "id": "1775066436660-99",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 201,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2026-05-16"
+  },
+  {
+    "id": "1775066436660-100",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 6809,
+    "category": "Salary",
+    "type": "income",
+    "date": "2026-05-31"
+  },
+  {
+    "id": "1775066436660-101",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-06-01"
+  },
+  {
+    "id": "1775066436660-102",
+    "userId": "1775065082410",
+    "title": "Home generic",
+    "amount": 183,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-06-09"
+  },
+  {
+    "id": "1775066436660-103",
+    "userId": "1775065082410",
+    "title": "Food generic",
+    "amount": 134,
+    "category": "Food",
+    "type": "expense",
+    "date": "2026-06-03"
+  },
+  {
+    "id": "1775066436660-104",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 215,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2026-06-13"
+  },
+  {
+    "id": "1775066436660-105",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 308,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2026-06-12"
+  },
+  {
+    "id": "1775066436660-106",
+    "userId": "1775065082410",
+    "title": "Savings generic",
+    "amount": 184,
+    "category": "Savings",
+    "type": "expense",
+    "date": "2026-06-14"
+  },
+  {
+    "id": "1775066436660-107",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 8244,
+    "category": "Salary",
+    "type": "income",
+    "date": "2026-06-30"
+  },
+  {
+    "id": "1775066436660-108",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-07-01"
+  },
+  {
+    "id": "1775066436660-109",
+    "userId": "1775065082410",
+    "title": "Home generic",
+    "amount": 116,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-07-08"
+  },
+  {
+    "id": "1775066436660-110",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 351,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2026-07-11"
+  },
+  {
+    "id": "1775066436660-111",
+    "userId": "1775065082410",
+    "title": "Travel generic",
+    "amount": 235,
+    "category": "Travel",
+    "type": "expense",
+    "date": "2026-07-11"
+  },
+  {
+    "id": "1775066436660-112",
+    "userId": "1775065082410",
+    "title": "Home generic",
+    "amount": 179,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-07-08"
+  },
+  {
+    "id": "1775066436660-113",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 393,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2026-07-08"
+  },
+  {
+    "id": "1775066436660-114",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 7039,
+    "category": "Salary",
+    "type": "income",
+    "date": "2026-07-31"
+  },
+  {
+    "id": "1775066436660-115",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-08-01"
+  },
+  {
+    "id": "1775066436660-116",
+    "userId": "1775065082410",
+    "title": "Shopping generic",
+    "amount": 331,
+    "category": "Shopping",
+    "type": "expense",
+    "date": "2026-08-25"
+  },
+  {
+    "id": "1775066436660-117",
+    "userId": "1775065082410",
+    "title": "Savings generic",
+    "amount": 316,
+    "category": "Savings",
+    "type": "expense",
+    "date": "2026-08-02"
+  },
+  {
+    "id": "1775066436660-118",
+    "userId": "1775065082410",
+    "title": "Food generic",
+    "amount": 249,
+    "category": "Food",
+    "type": "expense",
+    "date": "2026-08-06"
+  },
+  {
+    "id": "1775066436660-119",
+    "userId": "1775065082410",
+    "title": "Travel generic",
+    "amount": 371,
+    "category": "Travel",
+    "type": "expense",
+    "date": "2026-08-06"
+  },
+  {
+    "id": "1775066436660-120",
+    "userId": "1775065082410",
+    "title": "Food generic",
+    "amount": 105,
+    "category": "Food",
+    "type": "expense",
+    "date": "2026-08-05"
+  },
+  {
+    "id": "1775066436660-121",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 6781,
+    "category": "Salary",
+    "type": "income",
+    "date": "2026-08-31"
+  },
+  {
+    "id": "1775066436660-122",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-09-01"
+  },
+  {
+    "id": "1775066436660-123",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 230,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2026-09-06"
+  },
+  {
+    "id": "1775066436660-124",
+    "userId": "1775065082410",
+    "title": "Shopping generic",
+    "amount": 146,
+    "category": "Shopping",
+    "type": "expense",
+    "date": "2026-09-21"
+  },
+  {
+    "id": "1775066436660-125",
+    "userId": "1775065082410",
+    "title": "Savings generic",
+    "amount": 325,
+    "category": "Savings",
+    "type": "expense",
+    "date": "2026-09-17"
+  },
+  {
+    "id": "1775066436660-126",
+    "userId": "1775065082410",
+    "title": "Savings generic",
+    "amount": 21,
+    "category": "Savings",
+    "type": "expense",
+    "date": "2026-09-19"
+  },
+  {
+    "id": "1775066436660-127",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 7544,
+    "category": "Salary",
+    "type": "income",
+    "date": "2026-09-30"
+  },
+  {
+    "id": "1775066436660-128",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-10-01"
+  },
+  {
+    "id": "1775066436660-129",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 32,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2026-10-23"
+  },
+  {
+    "id": "1775066436660-130",
+    "userId": "1775065082410",
+    "title": "Food generic",
+    "amount": 120,
+    "category": "Food",
+    "type": "expense",
+    "date": "2026-10-08"
+  },
+  {
+    "id": "1775066436660-131",
+    "userId": "1775065082410",
+    "title": "Food generic",
+    "amount": 368,
+    "category": "Food",
+    "type": "expense",
+    "date": "2026-10-07"
+  },
+  {
+    "id": "1775066436660-132",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 8112,
+    "category": "Salary",
+    "type": "income",
+    "date": "2026-10-31"
+  },
+  {
+    "id": "1775066436660-133",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-11-01"
+  },
+  {
+    "id": "1775066436660-134",
+    "userId": "1775065082410",
+    "title": "Home generic",
+    "amount": 379,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-10-31"
+  },
+  {
+    "id": "1775066436660-135",
+    "userId": "1775065082410",
+    "title": "Travel generic",
+    "amount": 312,
+    "category": "Travel",
+    "type": "expense",
+    "date": "2026-11-07"
+  },
+  {
+    "id": "1775066436660-136",
+    "userId": "1775065082410",
+    "title": "Travel generic",
+    "amount": 246,
+    "category": "Travel",
+    "type": "expense",
+    "date": "2026-11-05"
+  },
+  {
+    "id": "1775066436660-137",
+    "userId": "1775065082410",
+    "title": "Monthly Salary",
+    "amount": 8383,
+    "category": "Salary",
+    "type": "income",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "1775066436660-138",
+    "userId": "1775065082410",
+    "title": "Monthly Rent",
+    "amount": 1500,
+    "category": "Home",
+    "type": "expense",
+    "date": "2026-12-01"
+  },
+  {
+    "id": "1775066436660-139",
+    "userId": "1775065082410",
+    "title": "Shopping generic",
+    "amount": 274,
+    "category": "Shopping",
+    "type": "expense",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "1775066436660-140",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 230,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "1775066436660-141",
+    "userId": "1775065082410",
+    "title": "Entertainment generic",
+    "amount": 347,
+    "category": "Entertainment",
+    "type": "expense",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "1775066436660-142",
+    "userId": "1775065082410",
+    "title": "Bills generic",
+    "amount": 150,
+    "category": "Bills",
+    "type": "expense",
+    "date": "2026-12-16"
+  }
+]

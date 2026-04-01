@@ -65,6 +65,68 @@ export const ExpenseProvider = ({ children }) => {
         }
     };
 
+    const seedDemoData = async () => {
+        try {
+            setLoading(true);
+            const demoExpenses = [];
+            const categories = {
+                expense: ['Food', 'Travel', 'Home', 'Bills', 'Shopping', 'Entertainment', 'Savings'],
+                income: ['Salary', 'Freelance', 'Investments']
+            };
+            const currentYear = new Date().getFullYear();
+            
+            // Generate for previous year and current year
+            for (let year = currentYear - 1; year <= currentYear; year++) {
+                for (let month = 0; month <= 11; month++) {
+                    // Add monthly salary
+                    demoExpenses.push({
+                        title: 'Monthly Salary',
+                        amount: Math.floor(Math.random() * (8500 - 6000) + 6000),
+                        category: 'Salary',
+                        type: 'income',
+                        date: new Date(year, month, 1).toISOString().split('T')[0]
+                    });
+                    
+                    // Add rent
+                    demoExpenses.push({
+                        title: 'Monthly Rent',
+                        amount: 1500,
+                        category: 'Home',
+                        type: 'expense',
+                        date: new Date(year, month, 2).toISOString().split('T')[0]
+                    });
+
+                    // Add 3-5 random expenses per month
+                    const numExpenses = Math.floor(Math.random() * 3) + 3;
+                    for (let i = 0; i < numExpenses; i++) {
+                        const cat = categories.expense[Math.floor(Math.random() * categories.expense.length)];
+                        demoExpenses.push({
+                            title: `${cat} generic`,
+                            amount: Math.floor(Math.random() * (400 - 20) + 20),
+                            category: cat,
+                            type: 'expense',
+                            date: new Date(year, month, Math.floor(Math.random() * 28) + 1).toISOString().split('T')[0]
+                        });
+                    }
+                }
+            }
+
+            // Post to bulk endpoint
+            await axios.post('/api/expenses/bulk', { expenses: demoExpenses }, {
+                headers: { 'Authorization': `Bearer ${token}` }
+            });
+            
+            // Refresh local state
+            await fetchExpenses();
+            return { success: true };
+        } catch (err) {
+            console.error(err);
+            return { success: false, error: 'Failed to seed data' };
+        } finally {
+            setLoading(false);
+        }
+    };
+
     const getTotals = () => {
         const income = expenses.filter(e => e.type === 'income').reduce((acc, curr) => acc + curr.amount, 0);
         const expense = expenses.filter(e => e.type === 'expense').reduce((acc, curr) => acc + curr.amount, 0);
@@ -83,7 +145,8 @@ export const ExpenseProvider = ({ children }) => {
             addExpense,
             deleteExpense,
             getTotals,
-            refresh: fetchExpenses
+            refresh: fetchExpenses,
+            seedDemoData
         }}>
             {children}
         </ExpenseContext.Provider>

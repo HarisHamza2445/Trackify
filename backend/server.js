@@ -164,6 +164,34 @@ app.post('/api/expenses', authenticateToken, (req, res) => {
     }
 });
 
+app.post('/api/expenses/bulk', authenticateToken, (req, res) => {
+    try {
+        const items = req.body.expenses;
+        if (!Array.isArray(items)) {
+            return res.status(400).json({ error: 'Expected an array of expenses' });
+        }
+
+        const expenses = readData(EXPENSES_FILE);
+        
+        const newExpenses = items.map((item, index) => ({
+            id: Date.now().toString() + '-' + index,
+            userId: req.user.id,
+            title: item.title,
+            amount: parseFloat(item.amount),
+            category: item.category,
+            type: item.type,
+            date: item.date || new Date().toISOString().split('T')[0],
+        }));
+
+        expenses.push(...newExpenses);
+        writeData(EXPENSES_FILE, expenses);
+        res.status(201).json({ message: `Successfully inserted ${newExpenses.length} records.`, count: newExpenses.length });
+    } catch (error) {
+        console.error('Bulk Save Error:', error);
+        res.status(500).json({ error: 'Failed to save bulk expenses' });
+    }
+});
+
 app.delete('/api/expenses/:id', authenticateToken, (req, res) => {
     try {
         const expenses = readData(EXPENSES_FILE);
