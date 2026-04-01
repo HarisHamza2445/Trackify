@@ -14,7 +14,7 @@ const ExpenseForm = () => {
     const [loading, setLoading] = useState(false);
     const [success, setSuccess] = useState(false);
 
-    const categories = ['Food', 'Travel', 'Shopping', 'Home', 'Finance', 'Salary', 'Freelance', 'Other'];
+    const categories = ['Food', 'Travel', 'Shopping', 'Home', 'Finance', 'Savings', 'Salary', 'Freelance', 'Other'];
 
     const handleChange = (e) => {
         setFormData({ ...formData, [e.target.name]: e.target.value });
